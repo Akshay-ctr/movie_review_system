@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+*.log
+.env.local
+public/file.svg
+public/globe.svg
+public/next.svg
+public/vercel.svg
+public/window.svg
+AGENTS.md
+CLAUDE.md
+README.md
